@@ -1,0 +1,44 @@
+{
+  "cassandra_chimera_v2": {
+    "strategic_doctrine": {
+      "quantum_superposition_strategy": 0.97,
+      "non_linear_engagement": 0.92,
+      "cognitive_primacy": 0.95,
+      "entropic_warfare": 0.90,
+      "multi_domain_sync": 0.94,
+      "chaos_resilience": 0.88,
+      "quantum_decision_superiority": 0.96
+    },
+    "quantum_parameters": {
+      "entanglement_coherence": 0.98,
+      "superposition_resolution": 0.96,
+      "decoherence_resistance": 0.92,
+      "quantum_error_correction": 0.97,
+      "temporal_superposition": 0.89,
+      "quantum_ghost_imaging": 0.94
+    },
+    "strategic_metrics": {
+      "decision_advantage": 0.95,
+      "temporal_dominance": 0.91,
+      "information_superiority": 0.97,
+      "cognitive_load_optimization": 0.87,
+      "entropy_management": 0.93,
+      "chaos_prediction": 0.89
+    },
+    "ethical_governance": {
+      "ihl_compliance_threshold": 0.99,
+      "human_override_priority": 1.0,
+      "accountability_traceability": 0.99,
+      "escalation_control": 0.96,
+      "transparency_requirement": 0.98,
+      "consent_verification": 0.97
+    },
+    "system_resilience": {
+      "red_team_continuous": 0.95,
+      "quantum_crypto_agility": 0.93,
+      "distributed_consensus": 0.91,
+      "graceful_degradation": 0.89,
+      "adaptive_learning": 0.94
+    }
+  }
+}
